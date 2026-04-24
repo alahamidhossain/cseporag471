@@ -1,0 +1,22 @@
+{
+  "name": "md_22101753",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 1461",
+    "build": "next build",
+    "start": "next start -p 1461",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "mongoose": "^9.2.4",
+    "next": "16.1.6",
+    "qrcode": "^1.5.4",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6"
+  }
+}

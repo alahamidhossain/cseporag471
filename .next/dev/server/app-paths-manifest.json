@@ -1,0 +1,4 @@
+{
+  "/api/suppliers/route": "app/api/suppliers/route.js",
+  "/suppliers/page": "app/suppliers/page.js"
+}
